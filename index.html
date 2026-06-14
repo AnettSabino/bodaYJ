@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestra Boda</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Fuentes -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- OVERLAY MUSICA -->
+
+<div class="start-overlay"
+     id="startOverlay">
+
+    <div class="start-box">
+
+        <h2>
+
+            Joan & Yuritzi
+
+        </h2>
+
+        <p>
+
+            Toca para comenzar
+
+        </p>
+
+    </div>
+
+</div>
+
+
+    <main class="container">
+
+        <!-- AUDIO -->
+
+        <audio id="audio"
+               autoplay
+               loop>
+
+            <source src="music/cancion.mp3"
+                    type="audio/mpeg">
+
+        </audio>
+
+        <!-- ========================= -->
+        <!-- PLAYER -->
+        <!-- ========================= -->
+
+        <section class="music-player fade">
+
+            <button id="backward"
+                    class="player-btn">
+
+                ‹‹
+
+            </button>
+
+            <button id="playPause"
+                    class="player-btn">
+
+                ❚❚
+
+            </button>
+
+            <button id="forward"
+                    class="player-btn">
+
+                ››
+
+            </button>
+
+            <span id="currentTime">
+
+                0:00
+
+            </span>
+
+            <input type="range"
+                   id="progressBar"
+                   value="0">
+
+            <span id="duration">
+
+                0:00
+
+            </span>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- GALERÍA -->
+        <!-- ========================= -->
+
+        <section class="top-gallery fade">
+
+            <div class="gallery-track">
+
+                <!-- imágenes -->
+
+                <img src="img/imagen1.jpg">
+                <img src="img/imagen2.jpg">
+                <img src="img/imagen3.jpg">    
+                <img src="img/imagen4.jpg">
+                <img src="img/imagen5.jpg">
+                <img src="img/imagen6.jpg">
+                <img src="img/imagen7.jpg">
+                <img src="img/imagen8.jpg">
+
+                <img src="img/imagen1.jpg">
+                <img src="img/imagen2.jpg">
+                <img src="img/imagen3.jpg">    
+                <img src="img/imagen4.jpg">
+                <img src="img/imagen5.jpg">
+                <img src="img/imagen6.jpg">
+                <img src="img/imagen7.jpg">
+                <img src="img/imagen8.jpg">
+
+                <img src="img/imagen1.jpg">
+                <img src="img/imagen2.jpg">
+                <img src="img/imagen3.jpg">    
+                <img src="img/imagen4.jpg">
+                <img src="img/imagen5.jpg">
+                <img src="img/imagen6.jpg">
+                <img src="img/imagen7.jpg">
+                <img src="img/imagen8.jpg">
+
+                <img src="img/imagen1.jpg">
+                <img src="img/imagen2.jpg">
+                <img src="img/imagen3.jpg">    
+                <img src="img/imagen4.jpg">
+                <img src="img/imagen5.jpg">
+                <img src="img/imagen6.jpg">
+                <img src="img/imagen7.jpg">
+                <img src="img/imagen8.jpg">
+
+                <img src="img/imagen1.jpg">
+                <img src="img/imagen2.jpg">
+                <img src="img/imagen3.jpg">    
+                <img src="img/imagen4.jpg">
+                <img src="img/imagen5.jpg">
+                <img src="img/imagen6.jpg">
+                <img src="img/imagen7.jpg">
+                <img src="img/imagen8.jpg">
+
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- HERO -->
+        <!-- ========================= -->
+
+        <section class="hero fade">
+
+            <p class="subtitle">
+
+                Nos Casamos
+
+            </p>
+
+            <h1>
+
+                Joan <span>&</span> Yuritzi
+
+            </h1>
+
+            <p class="date">
+
+                19 · Diciembre · 2026
+
+            </p>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- COUNTDOWN -->
+        <!-- ========================= -->
+
+        <section class="countdown fade">
+
+            <div class="time-box">
+
+                <h2 id="days">00</h2>
+
+                <p>Días</p>
+
+            </div>
+
+            <div class="time-box">
+
+                <h2 id="hours">00</h2>
+
+                <p>Horas</p>
+
+            </div>
+
+            <div class="time-box">
+
+                <h2 id="minutes">00</h2>
+
+                <p>Minutos</p>
+
+            </div>
+
+            <div class="time-box">
+
+                <h2 id="seconds">00</h2>
+
+                <p>Segundos</p>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- MENSAJE -->
+        <!-- ========================= -->
+
+        <section class="message fade">
+
+            <p>
+
+                Con mucha emoción queremos compartir contigo
+                uno de los días más importantes de nuestras vidas.
+
+            </p>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- BOTONES -->
+        <!-- ========================= -->
+
+        <section class="buttons fade">
+
+            <a class="btn"
+               href="https://wa.me/527121813754?text=Hola%20Yuri,%20quiero%20confirmar%20mi%20asistencia%20"
+               target="_blank">
+
+               Confirmar asistencia con la novia
+
+            </a>
+
+            <a class="btn"
+               href="https://wa.me/525574216171?text=Hola%20Joan,%20quiero%20confirmar%20mi%20asistencia%20"
+               target="_blank">
+
+               Confirmar asistencia con el novio
+
+            </a>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- UBICACIÓN -->
+        <!-- ========================= -->
+
+        <section class="location fade">
+
+    <!-- TEXTO -->
+
+    <div class="location-info">
+
+        <h3>
+
+            Ubicación
+
+        </h3>
+
+        <p>
+
+            Rancho "La Nueva Esperanza"
+
+        </p>
+
+        <a class="map-btn"
+           href="https://maps.app.goo.gl/QTLwKiR9ZpKpmpXe8?g_st=ic"
+           target="_blank">
+
+           Ver ubicación
+
+        </a>
+
+    </div>
+
+    <!-- FOTO -->
+
+    <div class="ubicacion-images">
+
+        <img src="img/imagen10.jpg"
+             alt="Ubicación del evento">
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
